@@ -1,9 +1,5 @@
 package com.apilrijal;
 
-/**
- * JDBC Connectivity and update!
- *
- */
 import java.sql.SQLException;
 
 /**
@@ -34,4 +30,3 @@ public class App
        
     }
 }
-

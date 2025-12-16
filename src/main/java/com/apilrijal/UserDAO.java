@@ -6,10 +6,10 @@ import java.sql.SQLException;
 
 public class UserDAO {
 
-    public static final String URL = "jdbc:mysql://localhost:3306/clicknbuy";
+    public static final String URL = "jdbc:mysql://localhost:3306/clicknbuy"; //testing with localhost
 
-    public static final String USER_NAME = "root";
-    public static final String PASSWORD = "password";
+    public static final String USER_NAME = "root"; // Demonstration purpose only
+    public static final String PASSWORD = "password"; // Demonstration Purpose only
 
     public int addUser(User newUser) throws ClassNotFoundException, SQLException{
         
@@ -33,4 +33,3 @@ public class UserDAO {
     
    
 }
-
